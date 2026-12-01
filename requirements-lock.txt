@@ -1,5 +1,5 @@
 # Fully locked environment (direct + transitive) used to produce every number in the report.
-# Python 3.12, x86_64. Install with:  pip install -r requirements-lock.txt
+#Install with:  pip install -r requirements-lock.txt
 contourpy==1.4.0
 cycler==0.12.1
 fonttools==4.68.0

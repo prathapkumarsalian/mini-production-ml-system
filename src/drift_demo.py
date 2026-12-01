@@ -3,6 +3,7 @@
 (2) Simulated shock: the same batch with a price rise, an engagement drop, a new payment method
     and a broken upstream feed (40% missing ratings).
 Usage: python -m src.drift_demo"""
+
 import json, logging
 import numpy as np
 import pandas as pd

@@ -1,8 +1,6 @@
 """Ingestion, cleaning, leak-free stratified split and the preprocessing pipeline.
 
 Every transformer in `build_preprocessor` is FITTED ONLY on the training partition
-(inside the sklearn Pipeline in train.py) and merely applied to validation, test and
-inference data.
 """
 from __future__ import annotations
 import logging

@@ -1,7 +1,6 @@
 """Central configuration: dataset paths, feature lists, split settings.
 
-Dataset: "Predictive Analytics for Customer Churn: Dataset" (Kaggle, safrin03),
-originally from a Coursera Data Science Challenge. Place train.csv and test.csv in data/.
+Dataset: Place train.csv and test.csv in data/.
 https://www.kaggle.com/datasets/safrin03/predictive-analytics-for-customer-churn-dataset
 """
 from pathlib import Path

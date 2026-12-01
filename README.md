@@ -1,8 +1,7 @@
 # Mini Production ML System: Subscriber Churn Prediction
 
 End-to-end churn system built on the public
-Kaggle dataset **"Predictive Analytics for Customer Churn: Dataset"** (safrin03; originally a Coursera
-Data Science Challenge for a video-streaming subscription service). It covers a leak-free stratified split,
+Kaggle dataset **"Predictive Analytics for Customer Churn: Dataset"**. It covers a leak-free stratified split,
 train-only preprocessing, class-weighted models with a validation-tuned threshold and validation-based
 champion selection, serialized artifacts, a production-style batch scoring CLI (plus an optional FastAPI
 service), latency/throughput profiling, robustness tests and PSI/KS drift monitoring.
@@ -54,8 +53,8 @@ Individual steps:
 
 ```bash
 python -m src.train                                 # artifacts/*.joblib, metadata.json, reports/metrics.json
-python -m src.leakage_audit                         # 8 automated leakage checks -> reports/leakage_audit.json
-python -m unittest discover -s tests -t . -v        # 17 unit tests
+python -m src.leakage_audit                         # automated leakage checks -> reports/leakage_audit.json
+python -m unittest discover -s tests -t . -v        #unit tests
 python -m src.business_cost                         # campaign economics, cost-optimal threshold -> reports/business_cost.json
 python -m src.make_inference_batch                  # data/inference_batch.csv (5,000 rows of test.csv + bad rows)
 python -m serving.app --input data/inference_batch.csv --output outputs/scored.csv --log-file outputs/batch.log

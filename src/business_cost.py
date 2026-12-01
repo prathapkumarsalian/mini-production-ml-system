@@ -3,7 +3,7 @@
 Usage: python -m src.business_cost [--contact-cost 2] [--offer-cost 10] [--success-rate 0.30] [--months 12]
 Writes reports/business_cost.json.
 
-Cost model (all assumptions are CLI parameters; change them to your company's numbers):
+Cost model (all assumptions are CLI parameters):
   * every contacted subscriber costs `contact_cost` (handling) + `offer_cost` (a retention credit that
     ANY contacted subscriber can redeem, so false alarms are not free);
   * a contacted true churner is retained with probability `success_rate` and is then worth
