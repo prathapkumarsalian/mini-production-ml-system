@@ -32,8 +32,10 @@ the complete environment (direct + transitive) used to produce every number in t
 
 
 **Windows (PowerShell, e.g. the VS Code terminal)**
+'''sh Windows Powershell
 python -m venv .venv 
-.\.venv\Scripts\Activate.ps1                # if blocked: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+.\.venv\Scripts\Activate.ps1               
+# if blocked: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 pip install -r requirements-lock.txt
 .\run_all.ps1                               # same steps as run_all.sh
 ```
