@@ -1,0 +1,99 @@
+{
+  "mode": "in-process (shared ChurnScorer, threads)",
+  "env": {
+    "python": "3.14.7",
+    "cpu_count": 12,
+    "machine": "AMD64"
+  },
+  "duration_s_per_level": 10,
+  "levels": [
+    {
+      "batch_size": 1,
+      "concurrency": 1,
+      "requests": 111,
+      "errors": 0,
+      "requests_per_s": 11.1,
+      "records_per_s": 11.0,
+      "p50_ms": 80.68,
+      "p95_ms": 140.8,
+      "p99_ms": 162.17
+    },
+    {
+      "batch_size": 1,
+      "concurrency": 4,
+      "requests": 131,
+      "errors": 0,
+      "requests_per_s": 12.9,
+      "records_per_s": 13.0,
+      "p50_ms": 301.14,
+      "p95_ms": 585.14,
+      "p99_ms": 699.71
+    },
+    {
+      "batch_size": 1,
+      "concurrency": 8,
+      "requests": 118,
+      "errors": 0,
+      "requests_per_s": 11.4,
+      "records_per_s": 11.0,
+      "p50_ms": 623.18,
+      "p95_ms": 1227.9,
+      "p99_ms": 1613.07
+    },
+    {
+      "batch_size": 1,
+      "concurrency": 16,
+      "requests": 114,
+      "errors": 0,
+      "requests_per_s": 10.6,
+      "records_per_s": 11.0,
+      "p50_ms": 1424.98,
+      "p95_ms": 2202.42,
+      "p99_ms": 2497.6
+    },
+    {
+      "batch_size": 100,
+      "concurrency": 1,
+      "requests": 116,
+      "errors": 0,
+      "requests_per_s": 11.6,
+      "records_per_s": 1157.0,
+      "p50_ms": 85.5,
+      "p95_ms": 142.23,
+      "p99_ms": 154.28
+    },
+    {
+      "batch_size": 100,
+      "concurrency": 4,
+      "requests": 140,
+      "errors": 0,
+      "requests_per_s": 13.7,
+      "records_per_s": 1371.0,
+      "p50_ms": 278.23,
+      "p95_ms": 516.05,
+      "p99_ms": 571.78
+    },
+    {
+      "batch_size": 100,
+      "concurrency": 8,
+      "requests": 148,
+      "errors": 0,
+      "requests_per_s": 14.2,
+      "records_per_s": 1418.0,
+      "p50_ms": 525.22,
+      "p95_ms": 923.81,
+      "p99_ms": 1026.67
+    },
+    {
+      "batch_size": 100,
+      "concurrency": 16,
+      "requests": 94,
+      "errors": 0,
+      "requests_per_s": 8.3,
+      "records_per_s": 835.0,
+      "p50_ms": 1902.61,
+      "p95_ms": 2413.25,
+      "p99_ms": 2640.14
+    }
+  ]
+}

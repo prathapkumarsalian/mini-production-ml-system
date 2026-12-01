@@ -1,0 +1,47 @@
+{
+  "env": {
+    "python": "3.14.7",
+    "cpu_count": 12,
+    "machine": "AMD64"
+  },
+  "single_record_latency": {
+    "repeats": 1000,
+    "p50_ms": 73.305,
+    "p95_ms": 130.388,
+    "p99_ms": 151.475,
+    "mean_ms": 76.759,
+    "max_ms": 177.617
+  },
+  "vectorised_throughput": [
+    {
+      "batch_size": 100,
+      "median_s": 0.0498,
+      "records_per_s": 2009.0,
+      "ms_per_1k": 497.834
+    },
+    {
+      "batch_size": 1000,
+      "median_s": 0.1336,
+      "records_per_s": 7488.0,
+      "ms_per_1k": 133.552
+    },
+    {
+      "batch_size": 10000,
+      "median_s": 0.3135,
+      "records_per_s": 31894.0,
+      "ms_per_1k": 31.354
+    },
+    {
+      "batch_size": 100000,
+      "median_s": 3.5884,
+      "records_per_s": 27868.0,
+      "ms_per_1k": 35.884
+    }
+  ],
+  "end_to_end_cli_100k": {
+    "rows": 100000,
+    "elapsed_s": 9.2427,
+    "records_per_s": 10819.3,
+    "note": "includes CSV read, schema validation, scoring and CSV write (median of 3)"
+  }
+}

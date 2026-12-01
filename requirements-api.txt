@@ -1,0 +1,9 @@
+# Optional online path (serving/api.py) and HTTP load testing (serving/load_test.py --url ...)
+# Lower-bounded ranges, so pip picks a pre-built wheel for your Python version (Windows/Python 3.13+
+# has no wheel for older pydantic-core and would need a Rust/C++ compiler). After installing,
+# freeze your exact versions with:  pip freeze > requirements-api-lock.txt
+-r requirements.txt
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.9
+requests>=2.31

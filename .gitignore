@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+outputs/
+.venv/
+data/train.csv
+data/test.csv

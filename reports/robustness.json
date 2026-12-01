@@ -1,0 +1,81 @@
+{
+  "batch_scenarios": [
+    {
+      "scenario": "Clean test set (reference)",
+      "pr_auc": 0.4089423928747294,
+      "rows_scored": 36569,
+      "rows_rejected": 0,
+      "mode": "model",
+      "unseen_flagged": 0
+    },
+    {
+      "scenario": "30% NaN injected in 5 optional features",
+      "pr_auc": 0.3782249077665807,
+      "rows_scored": 36569,
+      "rows_rejected": 0,
+      "mode": "model",
+      "unseen_flagged": 0
+    },
+    {
+      "scenario": "20% unseen categories (PaymentMethod, DeviceRegistered)",
+      "pr_auc": 0.40851673387755894,
+      "rows_scored": 36569,
+      "rows_rejected": 0,
+      "mode": "model",
+      "unseen_flagged": 12860
+    },
+    {
+      "scenario": "5% extreme (valid-range) outliers",
+      "pr_auc": 0.39030198120895987,
+      "rows_scored": 36569,
+      "rows_rejected": 0,
+      "mode": "model",
+      "unseen_flagged": 0
+    },
+    {
+      "scenario": "~5% malformed rows (text in numeric, rating=42, missing required)",
+      "pr_auc": 0.4075655043746116,
+      "rows_scored": 34743,
+      "rows_rejected": 1826,
+      "mode": "model",
+      "unseen_flagged": 0
+    },
+    {
+      "scenario": "Corrupt model artifact -> heuristic fallback",
+      "pr_auc": 0.2903393852968156,
+      "rows_scored": 36569,
+      "rows_rejected": 0,
+      "mode": "fallback_heuristic"
+    }
+  ],
+  "single_record_cases": [
+    {
+      "case": "all optional fields missing",
+      "outcome": "scored p=0.598 (high, unseen=0)"
+    },
+    {
+      "case": "unseen subscription type",
+      "outcome": "scored p=0.599 (high, unseen=1)"
+    },
+    {
+      "case": "extreme outlier",
+      "outcome": "scored p=0.468 (medium, unseen=0)"
+    },
+    {
+      "case": "negative AccountAge",
+      "outcome": "rejected: AccountAge: -5.0 outside allowed range [0, 600]"
+    },
+    {
+      "case": "text in numeric",
+      "outcome": "rejected: MonthlyCharges: not numeric ('twelve')"
+    },
+    {
+      "case": "200 viewing hours/week",
+      "outcome": "rejected: ViewingHoursPerWeek: 200.0 outside allowed range [0, 168]"
+    },
+    {
+      "case": "missing CustomerID",
+      "outcome": "rejected: CustomerID: required field missing"
+    }
+  ]
+}

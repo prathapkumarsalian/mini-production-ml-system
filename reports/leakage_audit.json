@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "check": "No CustomerID in two partitions",
+      "result": "PASS",
+      "detail": "0 overlapping IDs"
+    },
+    {
+      "check": "No identical feature rows shared by train and test",
+      "result": "PASS",
+      "detail": "0 identical rows"
+    },
+    {
+      "check": "Stratification keeps churn rate identical",
+      "result": "PASS",
+      "detail": "train/val/test = [0.1812, 0.1812, 0.1812]"
+    },
+    {
+      "check": "Target, ID and excluded columns are not model inputs",
+      "result": "PASS",
+      "detail": "offending: none"
+    },
+    {
+      "check": "Preprocessing statistics learned from TRAIN only",
+      "result": "PASS",
+      "detail": "clip bounds equal train quantiles: True; equal full-data quantiles: False"
+    },
+    {
+      "check": "Scaler fitted on train only",
+      "result": "PASS",
+      "detail": "n_samples_seen = 170,650 (train = 170,650)"
+    },
+    {
+      "check": "No single feature is a near-perfect proxy of the label (AUC < 0.90)",
+      "result": "PASS",
+      "detail": "strongest single feature AccountAge AUC 0.647"
+    },
+    {
+      "check": "Threshold and model chosen on validation (test used once)",
+      "result": "PASS",
+      "detail": "threshold 0.562 tuned on validation; champion by validation PR-AUC"
+    }
+  ],
+  "single_feature_auc": {
+    "AccountAge": 0.647,
+    "MonthlyCharges": 0.575,
+    "TotalCharges": 0.598,
+    "ViewingHoursPerWeek": 0.597,
+    "AverageViewingDuration": 0.61,
+    "ContentDownloadsPerMonth": 0.595,
+    "UserRating": 0.518,
+    "SupportTicketsPerMonth": 0.565,
+    "WatchlistSize": 0.515
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "assumptions": {
+    "contact_cost": 2.0,
+    "offer_cost": 5.0,
+    "success_rate": 0.3,
+    "months": 12.0
+  },
+  "cost_optimal_threshold_validation": 0.455,
+  "test_n": 36569,
+  "strategies": {
+    "Contact nobody": {
+      "threshold": 2.0,
+      "contacted": 0,
+      "contacted_pct": 0.0,
+      "churners_reached": 0,
+      "false_alarms": 0,
+      "expected_saved_revenue": 0.0,
+      "campaign_cost": 0.0,
+      "net_value": 0.0
+    },
+    "Contact everybody": {
+      "threshold": -1.0,
+      "contacted": 36569,
+      "contacted_pct": 100.0,
+      "churners_reached": 6628,
+      "false_alarms": 29941,
+      "expected_saved_revenue": 321421.0,
+      "campaign_cost": 255983.0,
+      "net_value": 65438.0
+    },
+    "Heuristic rule (>= 0.5)": {
+      "threshold": 0.5,
+      "contacted": 9656,
+      "contacted_pct": 26.4,
+      "churners_reached": 3060,
+      "false_alarms": 6596,
+      "expected_saved_revenue": 161421.0,
+      "campaign_cost": 67592.0,
+      "net_value": 93829.0
+    },
+    "Champion, F1-tuned threshold": {
+      "threshold": 0.5622,
+      "contacted": 11180,
+      "contacted_pct": 30.6,
+      "churners_reached": 3967,
+      "false_alarms": 7213,
+      "expected_saved_revenue": 202954.0,
+      "campaign_cost": 78260.0,
+      "net_value": 124694.0
+    },
+    "Champion, top 10% of scores": {
+      "threshold": 0.7374,
+      "contacted": 3657,
+      "contacted_pct": 10.0,
+      "churners_reached": 1818,
+      "false_alarms": 1839,
+      "expected_saved_revenue": 97137.0,
+      "campaign_cost": 25599.0,
+      "net_value": 71538.0
+    },
+    "Champion, cost-optimal threshold (from validation)": {
+      "threshold": 0.455,
+      "contacted": 16692,
+      "contacted_pct": 45.6,
+      "churners_reached": 5037,
+      "false_alarms": 11655,
+      "expected_saved_revenue": 252837.0,
+      "campaign_cost": 116844.0,
+      "net_value": 135993.0
+    }
+  },
+  "test_curve": [
+    {
+      "threshold": 0.05,
+      "net_value": 66450.0
+    },
+    {
+      "threshold": 0.055,
+      "net_value": 66863.0
+    },
+    {
+      "threshold": 0.06,
+      "net_value": 67248.0
+    },
+    {
+      "threshold": 0.065,
+      "net_value": 67752.0
+    },
+    {
+      "threshold": 0.07,
+      "net_value": 68400.0
+    },
+    {
+      "threshold": 0.075,
+      "net_value": 69016.0
+    },
+    {
+      "threshold": 0.08,
+      "net_value": 69618.0
+    },
+    {
+      "threshold": 0.085,
+      "net_value": 70430.0
+    },
+    {
+      "threshold": 0.09,
+      "net_value": 71394.0
+    },
+    {
+      "threshold": 0.095,
+      "net_value": 72221.0
+    },
+    {
+      "threshold": 0.1,
+      "net_value": 73341.0
+    },
+    {
+      "threshold": 0.105,
+      "net_value": 74372.0
+    },
+    {
+      "threshold": 0.11,
+      "net_value": 75376.0
+    },
+    {
+      "threshold": 0.115,
+      "net_value": 76453.0
+    },
+    {
+      "threshold": 0.12,
+      "net_value": 77410.0
+    },
+    {
+      "threshold": 0.125,
+      "net_value": 78672.0
+    },
+    {
+      "threshold": 0.13,
+      "net_value": 79564.0
+    },
+    {
+      "threshold": 0.135,
+      "net_value": 80696.0
+    },
+    {
+      "threshold": 0.14,
+      "net_value": 81942.0
+    },
+    {
+      "threshold": 0.145,
+      "net_value": 83030.0
+    },
+    {
+      "threshold": 0.15,
+      "net_value": 84281.0
+    },
+    {
+      "threshold": 0.155,
+      "net_value": 85134.0
+    },
+    {
+      "threshold": 0.16,
+      "net_value": 86565.0
+    },
+    {
+      "threshold": 0.165,
+      "net_value": 87807.0
+    },
+    {
+      "threshold": 0.17,
+      "net_value": 89026.0
+    },
+    {
+      "threshold": 0.175,
+      "net_value": 89904.0
+    },
+    {
+      "threshold": 0.18,
+      "net_value": 91343.0
+    },
+    {
+      "threshold": 0.185,
+      "net_value": 92631.0
+    },
+    {
+      "threshold": 0.19,
+      "net_value": 94021.0
+    },
+    {
+      "threshold": 0.195,
+      "net_value": 95495.0
+    },
+    {
+      "threshold": 0.2,
+      "net_value": 96594.0
+    },
+    {
+      "threshold": 0.205,
+      "net_value": 98041.0
+    },
+    {
+      "threshold": 0.21,
+      "net_value": 99200.0
+    },
+    {
+      "threshold": 0.215,
+      "net_value": 100286.0
+    },
+    {
+      "threshold": 0.22,
+      "net_value": 101479.0
+    },
+    {
+      "threshold": 0.225,
+      "net_value": 102948.0
+    },
+    {
+      "threshold": 0.23,
+      "net_value": 104162.0
+    },
+    {
+      "threshold": 0.235,
+      "net_value": 105244.0
+    },
+    {
+      "threshold": 0.24,
+      "net_value": 106473.0
+    },
+    {
+      "threshold": 0.245,
+      "net_value": 107569.0
+    },
+    {
+      "threshold": 0.25,
+      "net_value": 108912.0
+    },
+    {
+      "threshold": 0.255,
+      "net_value": 110536.0
+    },
+    {
+      "threshold": 0.26,
+      "net_value": 111440.0
+    },
+    {
+      "threshold": 0.265,
+      "net_value": 112493.0
+    },
+    {
+      "threshold": 0.27,
+      "net_value": 113663.0
+    },
+    {
+      "threshold": 0.275,
+      "net_value": 114797.0
+    },
+    {
+      "threshold": 0.28,
+      "net_value": 115803.0
+    },
+    {
+      "threshold": 0.285,
+      "net_value": 116928.0
+    },
+    {
+      "threshold": 0.29,
+      "net_value": 118085.0
+    },
+    {
+      "threshold": 0.295,
+      "net_value": 119117.0
+    },
+    {
+      "threshold": 0.3,
+      "net_value": 119974.0
+    },
+    {
+      "threshold": 0.305,
+      "net_value": 120790.0
+    },
+    {
+      "threshold": 0.31,
+      "net_value": 122164.0
+    },
+    {
+      "threshold": 0.315,
+      "net_value": 123189.0
+    },
+    {
+      "threshold": 0.32,
+      "net_value": 124351.0
+    },
+    {
+      "threshold": 0.325,
+      "net_value": 125292.0
+    },
+    {
+      "threshold": 0.33,
+      "net_value": 125986.0
+    },
+    {
+      "threshold": 0.335,
+      "net_value": 126902.0
+    },
+    {
+      "threshold": 0.34,
+      "net_value": 127552.0
+    },
+    {
+      "threshold": 0.345,
+      "net_value": 128288.0
+    },
+    {
+      "threshold": 0.35,
+      "net_value": 129097.0
+    },
+    {
+      "threshold": 0.355,
+      "net_value": 130190.0
+    },
+    {
+      "threshold": 0.36,
+      "net_value": 130778.0
+    },
+    {
+      "threshold": 0.365,
+      "net_value": 131472.0
+    },
+    {
+      "threshold": 0.37,
+      "net_value": 131976.0
+    },
+    {
+      "threshold": 0.375,
+      "net_value": 132561.0
+    },
+    {
+      "threshold": 0.38,
+      "net_value": 133191.0
+    },
+    {
+      "threshold": 0.385,
+      "net_value": 133641.0
+    },
+    {
+      "threshold": 0.39,
+      "net_value": 133726.0
+    },
+    {
+      "threshold": 0.395,
+      "net_value": 133910.0
+    },
+    {
+      "threshold": 0.4,
+      "net_value": 134111.0
+    },
+    {
+      "threshold": 0.405,
+      "net_value": 134522.0
+    },
+    {
+      "threshold": 0.41,
+      "net_value": 134892.0
+    },
+    {
+      "threshold": 0.415,
+      "net_value": 135280.0
+    },
+    {
+      "threshold": 0.42,
+      "net_value": 135342.0
+    },
+    {
+      "threshold": 0.425,
+      "net_value": 135514.0
+    },
+    {
+      "threshold": 0.43,
+      "net_value": 135713.0
+    },
+    {
+      "threshold": 0.435,
+      "net_value": 135762.0
+    },
+    {
+      "threshold": 0.44,
+      "net_value": 135960.0
+    },
+    {
+      "threshold": 0.445,
+      "net_value": 135960.0
+    },
+    {
+      "threshold": 0.45,
+      "net_value": 135598.0
+    },
+    {
+      "threshold": 0.455,
+      "net_value": 135993.0
+    },
+    {
+      "threshold": 0.46,
+      "net_value": 136193.0
+    },
+    {
+      "threshold": 0.465,
+      "net_value": 136291.0
+    },
+    {
+      "threshold": 0.47,
+      "net_value": 135910.0
+    },
+    {
+      "threshold": 0.475,
+      "net_value": 135624.0
+    },
+    {
+      "threshold": 0.48,
+      "net_value": 135628.0
+    },
+    {
+      "threshold": 0.485,
+      "net_value": 134536.0
+    },
+    {
+      "threshold": 0.49,
+      "net_value": 134101.0
+    },
+    {
+      "threshold": 0.495,
+      "net_value": 133783.0
+    },
+    {
+      "threshold": 0.5,
+      "net_value": 132954.0
+    },
+    {
+      "threshold": 0.505,
+      "net_value": 132593.0
+    },
+    {
+      "threshold": 0.51,
+      "net_value": 132465.0
+    },
+    {
+      "threshold": 0.515,
+      "net_value": 131732.0
+    },
+    {
+      "threshold": 0.52,
+      "net_value": 130813.0
+    },
+    {
+      "threshold": 0.525,
+      "net_value": 130263.0
+    },
+    {
+      "threshold": 0.53,
+      "net_value": 129564.0
+    },
+    {
+      "threshold": 0.535,
+      "net_value": 129038.0
+    },
+    {
+      "threshold": 0.54,
+      "net_value": 128510.0
+    },
+    {
+      "threshold": 0.545,
+      "net_value": 127837.0
+    },
+    {
+      "threshold": 0.55,
+      "net_value": 126637.0
+    },
+    {
+      "threshold": 0.555,
+      "net_value": 125797.0
+    },
+    {
+      "threshold": 0.56,
+      "net_value": 125047.0
+    },
+    {
+      "threshold": 0.565,
+      "net_value": 123935.0
+    },
+    {
+      "threshold": 0.57,
+      "net_value": 123197.0
+    },
+    {
+      "threshold": 0.575,
+      "net_value": 122213.0
+    },
+    {
+      "threshold": 0.58,
+      "net_value": 121069.0
+    },
+    {
+      "threshold": 0.585,
+      "net_value": 120399.0
+    },
+    {
+      "threshold": 0.59,
+      "net_value": 119037.0
+    },
+    {
+      "threshold": 0.595,
+      "net_value": 118105.0
+    },
+    {
+      "threshold": 0.6,
+      "net_value": 116601.0
+    },
+    {
+      "threshold": 0.605,
+      "net_value": 115376.0
+    },
+    {
+      "threshold": 0.61,
+      "net_value": 114079.0
+    },
+    {
+      "threshold": 0.615,
+      "net_value": 113320.0
+    },
+    {
+      "threshold": 0.62,
+      "net_value": 111912.0
+    },
+    {
+      "threshold": 0.625,
+      "net_value": 110753.0
+    },
+    {
+      "threshold": 0.63,
+      "net_value": 108931.0
+    },
+    {
+      "threshold": 0.635,
+      "net_value": 107806.0
+    },
+    {
+      "threshold": 0.64,
+      "net_value": 106453.0
+    },
+    {
+      "threshold": 0.645,
+      "net_value": 105065.0
+    },
+    {
+      "threshold": 0.65,
+      "net_value": 104025.0
+    },
+    {
+      "threshold": 0.655,
+      "net_value": 102975.0
+    },
+    {
+      "threshold": 0.66,
+      "net_value": 101768.0
+    },
+    {
+      "threshold": 0.665,
+      "net_value": 99499.0
+    },
+    {
+      "threshold": 0.67,
+      "net_value": 97709.0
+    },
+    {
+      "threshold": 0.675,
+      "net_value": 95836.0
+    },
+    {
+      "threshold": 0.68,
+      "net_value": 93644.0
+    },
+    {
+      "threshold": 0.685,
+      "net_value": 92854.0
+    },
+    {
+      "threshold": 0.69,
+      "net_value": 90256.0
+    },
+    {
+      "threshold": 0.695,
+      "net_value": 88074.0
+    },
+    {
+      "threshold": 0.7,
+      "net_value": 86660.0
+    },
+    {
+      "threshold": 0.705,
+      "net_value": 84129.0
+    },
+    {
+      "threshold": 0.71,
+      "net_value": 82499.0
+    },
+    {
+      "threshold": 0.715,
+      "net_value": 80622.0
+    },
+    {
+      "threshold": 0.72,
+      "net_value": 78742.0
+    },
+    {
+      "threshold": 0.725,
+      "net_value": 76906.0
+    },
+    {
+      "threshold": 0.73,
+      "net_value": 74307.0
+    },
+    {
+      "threshold": 0.735,
+      "net_value": 72464.0
+    },
+    {
+      "threshold": 0.74,
+      "net_value": 69970.0
+    },
+    {
+      "threshold": 0.745,
+      "net_value": 68002.0
+    },
+    {
+      "threshold": 0.75,
+      "net_value": 66041.0
+    },
+    {
+      "threshold": 0.755,
+      "net_value": 63749.0
+    },
+    {
+      "threshold": 0.76,
+      "net_value": 61832.0
+    },
+    {
+      "threshold": 0.765,
+      "net_value": 60538.0
+    },
+    {
+      "threshold": 0.77,
+      "net_value": 58100.0
+    },
+    {
+      "threshold": 0.775,
+      "net_value": 55400.0
+    },
+    {
+      "threshold": 0.78,
+      "net_value": 53267.0
+    },
+    {
+      "threshold": 0.785,
+      "net_value": 51161.0
+    },
+    {
+      "threshold": 0.79,
+      "net_value": 48429.0
+    },
+    {
+      "threshold": 0.795,
+      "net_value": 45694.0
+    },
+    {
+      "threshold": 0.8,
+      "net_value": 43049.0
+    },
+    {
+      "threshold": 0.805,
+      "net_value": 40896.0
+    },
+    {
+      "threshold": 0.81,
+      "net_value": 38844.0
+    },
+    {
+      "threshold": 0.815,
+      "net_value": 36923.0
+    },
+    {
+      "threshold": 0.82,
+      "net_value": 35233.0
+    },
+    {
+      "threshold": 0.825,
+      "net_value": 32727.0
+    },
+    {
+      "threshold": 0.83,
+      "net_value": 30626.0
+    },
+    {
+      "threshold": 0.835,
+      "net_value": 28397.0
+    },
+    {
+      "threshold": 0.84,
+      "net_value": 26337.0
+    },
+    {
+      "threshold": 0.845,
+      "net_value": 24088.0
+    },
+    {
+      "threshold": 0.85,
+      "net_value": 22017.0
+    },
+    {
+      "threshold": 0.855,
+      "net_value": 20582.0
+    },
+    {
+      "threshold": 0.86,
+      "net_value": 18753.0
+    },
+    {
+      "threshold": 0.865,
+      "net_value": 16850.0
+    },
+    {
+      "threshold": 0.87,
+      "net_value": 15013.0
+    },
+    {
+      "threshold": 0.875,
+      "net_value": 13157.0
+    },
+    {
+      "threshold": 0.88,
+      "net_value": 11401.0
+    },
+    {
+      "threshold": 0.885,
+      "net_value": 10146.0
+    },
+    {
+      "threshold": 0.89,
+      "net_value": 8909.0
+    },
+    {
+      "threshold": 0.895,
+      "net_value": 7671.0
+    },
+    {
+      "threshold": 0.9,
+      "net_value": 6728.0
+    },
+    {
+      "threshold": 0.905,
+      "net_value": 5687.0
+    },
+    {
+      "threshold": 0.91,
+      "net_value": 4548.0
+    },
+    {
+      "threshold": 0.915,
+      "net_value": 3779.0
+    },
+    {
+      "threshold": 0.92,
+      "net_value": 3163.0
+    },
+    {
+      "threshold": 0.925,
+      "net_value": 2459.0
+    },
+    {
+      "threshold": 0.93,
+      "net_value": 1820.0
+    },
+    {
+      "threshold": 0.935,
+      "net_value": 1340.0
+    },
+    {
+      "threshold": 0.94,
+      "net_value": 786.0
+    },
+    {
+      "threshold": 0.945,
+      "net_value": 566.0
+    },
+    {
+      "threshold": 0.95,
+      "net_value": 411.0
+    }
+  ],
+  "break_even_precision": 0.156,
+  "mean_monthly_charges": 12.49
+}

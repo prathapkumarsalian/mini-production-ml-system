@@ -1,0 +1,123 @@
+{
+  "model_version": "1.0.0",
+  "model_type": "LogisticRegression",
+  "champion": "Logistic regression (weighted)",
+  "trained_at": "2026-12-01T09:39:37.499261+00:00",
+  "sklearn_version": "1.9.1",
+  "features": [
+    "AccountAge",
+    "MonthlyCharges",
+    "TotalCharges",
+    "ViewingHoursPerWeek",
+    "AverageViewingDuration",
+    "ContentDownloadsPerMonth",
+    "UserRating",
+    "SupportTicketsPerMonth",
+    "WatchlistSize",
+    "SubscriptionType",
+    "PaymentMethod",
+    "ContentType",
+    "DeviceRegistered",
+    "GenrePreference",
+    "PaperlessBilling",
+    "MultiDeviceAccess",
+    "ParentalControl",
+    "SubtitlesEnabled"
+  ],
+  "numeric_features": [
+    "AccountAge",
+    "MonthlyCharges",
+    "TotalCharges",
+    "ViewingHoursPerWeek",
+    "AverageViewingDuration",
+    "ContentDownloadsPerMonth",
+    "UserRating",
+    "SupportTicketsPerMonth",
+    "WatchlistSize"
+  ],
+  "categorical_features": [
+    "SubscriptionType",
+    "PaymentMethod",
+    "ContentType",
+    "DeviceRegistered",
+    "GenrePreference",
+    "PaperlessBilling",
+    "MultiDeviceAccess",
+    "ParentalControl",
+    "SubtitlesEnabled"
+  ],
+  "binary_features": [],
+  "known_categories": {
+    "SubscriptionType": [
+      "basic",
+      "premium",
+      "standard"
+    ],
+    "PaymentMethod": [
+      "bank transfer",
+      "credit card",
+      "electronic check",
+      "mailed check"
+    ],
+    "ContentType": [
+      "both",
+      "movies",
+      "tv shows"
+    ],
+    "DeviceRegistered": [
+      "computer",
+      "mobile",
+      "tablet",
+      "tv"
+    ],
+    "GenrePreference": [
+      "action",
+      "comedy",
+      "drama",
+      "fantasy",
+      "sci-fi"
+    ],
+    "PaperlessBilling": [
+      "no",
+      "yes"
+    ],
+    "MultiDeviceAccess": [
+      "no",
+      "yes"
+    ],
+    "ParentalControl": [
+      "no",
+      "yes"
+    ],
+    "SubtitlesEnabled": [
+      "no",
+      "yes"
+    ]
+  },
+  "decision_threshold": 0.5622086751556812,
+  "best_params": {
+    "C": 10.0,
+    "class_weight": "balanced"
+  },
+  "fit_seconds": 4.096909299958497,
+  "train_prior": 0.18123058892469968,
+  "excluded_columns": [
+    "Gender"
+  ],
+  "split": {
+    "method": "stratified random on Churn, unique CustomerID",
+    "fractions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "n_train": 170650,
+    "n_val": 36568,
+    "n_test": 36569,
+    "pos_rate": {
+      "train": 0.18123058892469968,
+      "val": 0.18122402100196894,
+      "test": 0.18124641089447346
+    }
+  }
+}
