@@ -1,8 +1,6 @@
 """Optional online path: FastAPI service exposing /health and /predict.
 
 Run: uvicorn serving.api:app --port 8000
-The batch CLI (serving/app.py) is the primary, benchmarked interface for this use case;
-this service reuses the same ChurnScorer and schema contract for on-demand scoring.
 """
 from __future__ import annotations
 import logging, time

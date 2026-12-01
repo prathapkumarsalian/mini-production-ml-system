@@ -1,4 +1,4 @@
-"""Batch scoring entrypoint (production-style CLI).
+"""Batch scoring entrypoint
 
 Usage:
   python -m serving.app --input data/inference_batch.csv --output outputs/scored.csv
